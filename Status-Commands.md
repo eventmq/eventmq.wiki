@@ -1,6 +1,6 @@
-Current Commands and sample responses:
+## Current Commands and sample responses:
 
-STATUS:
+### STATUS:
 
 `{u'executed_functions': {},
  u'job_latencies': {u'05e055bd-f9c2-4271-8d17-1b9162de6c2d': [3295.920759168,
@@ -24,7 +24,7 @@ STATUS:
  u'waiting_message_counts': [u'default: 6']}
 `
 
-ROUTER_SHOW_WORKERS:
+### ROUTER_SHOW_WORKERS:
 
 
 `{u'connected_queues': {u'default': [[10,
@@ -35,13 +35,13 @@ ROUTER_SHOW_WORKERS:
                                                                                u'default']]}}}
 `
 
-ROUTER_SHOW_SCHEDULERS
+### ROUTER_SHOW_SCHEDULERS
 
 
 
-Proposed Format:
+## Proposed Format:
 
-connected_workers shall be a dictionary with the following key/value pairs
+### connected_workers shall be a dictionary with the following key/value pairs
 
 'available_slots' (int): # of slots the router reports a connected worker to have available
 
