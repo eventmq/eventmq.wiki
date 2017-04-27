@@ -43,18 +43,18 @@ Proposed Format:
 
 connected_workers shall be a dictionary with the following key/value pairs
 
-    'available_slots' (int): # of slots the router reports a connected worker to have available
+'available_slots' (int): # of slots the router reports a connected worker to have available
 
-    'maximum_slots' (int): # of maximum slots the worker is configured with
+'maximum_slots' (int): # of maximum slots the worker is configured with
 
-    'total_requests_received' (int64): # of total REQUEST messages received since birth
+'total_requests_received' (int64): # of total REQUEST messages received since birth
 
-    'total_readys_sent' (int64): # of total READY messages sent to broker since birth
+'total_readys_sent' (int64): # of total READY messages sent to broker since birth
 
-    'worker_subid_distribution': dictionary of key worker_subid (usually pid) to # of total jobs requested of that worker subprocess
+'worker_subid_distribution': dictionary of key worker_subid (usually pid) to # of total jobs requested of that worker subprocess
 
-    'bytes_received' (string): string representation of KiB/MiB etc. data received over socket
+'bytes_received' (string): string representation of KiB/MiB etc. data received over socket
 
-    'total_timeouts' (int64): # of REQUESTs that resulted in a TimeoutError
+'total_timeouts' (int64): # of REQUESTs that resulted in a TimeoutError
 
     
