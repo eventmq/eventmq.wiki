@@ -1,1 +1,25 @@
-TODO
+Current Commands and sample responses:
+
+STATUS:
+
+`{u'executed_functions': {},
+ u'job_latencies': {u'05e055bd-f9c2-4271-8d17-1b9162de6c2d': [3295.920759168,
+                                                              u'default'],
+                    u'4c4c275e-a7d9-4804-a901-9689435c881c': [3296.368422865,
+                                                              u'default'],
+                    u'64e2bfda-53f8-4a08-ae61-062e928635b6': [3295.921162693,
+                                                              u'default'],
+                    u'840f958c-da7e-425c-88d3-7891d53028c6': [3295.047327968,
+                                                              u'default'],
+                    u'940d5221-1a5b-422e-84bc-f04ee8a5050b': [3295.565693214,
+                                                              u'default'],
+                    u'95295dff-f6b5-45bc-bd24-1e2efe19128e': [3290.531664301,
+                                                              u'default'],
+                    u'a562e52b-64b6-4c2c-ab36-18cdb3906400': [3295.047780435,
+                                                              u'default'],
+                    u'b29d9e9a-a0cc-46e1-9c34-6119a63ae31d': [3295.566303094,
+                                                              u'default'],
+                    u'ba267ac6-3304-4aad-ae19-d15a24b83a10': [3296.368808786,
+                                                              u'default']},
+ u'waiting_message_counts': [u'default: 6']}
+`
