@@ -60,8 +60,10 @@ worker_name shall be a valid UUID(containing alphanumeric and '-' charactars onl
 'total_timeouts' (int64): # of REQUESTs that resulted in a TimeoutError
 
     
-'connected_queues' (rename to queues?) shall be a dictionary (keyed by queue_name) with the following key/value pairs
+### 'connected_queues' (rename to queues?) shall be a dictionary (keyed by queue_name) with the following key/value pairs
 
 'workers' (list): (priority, worker_name)
+
 'executed_functions' (list): executed_function_metric
+
     'executed_function_metric' (dict): includes : 'path': (str), 'callable': (str), execution_count: (int64)
