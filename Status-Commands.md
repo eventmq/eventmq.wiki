@@ -34,3 +34,5 @@ ROUTER_SHOW_WORKERS:
                                                                   u'queues': [[10,
                                                                                u'default']]}}}
 `
+
+ROUTER_SHOW_SCHEDULERS
