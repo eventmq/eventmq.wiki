@@ -41,7 +41,7 @@ ROUTER_SHOW_SCHEDULERS
 
 Proposed Format:
 
-``connected_workers` shall be a dictionary with the following key/value pairs`
+connected_workers shall be a dictionary with the following key/value pairs
 
     `'available_slots' (int): # of slots the router reports a connected worker to have available`
 
