@@ -41,7 +41,9 @@
 
 ## Proposed Format:
 
-### connected_workers shall be a dictionary with the following key/value pairs
+worker_name shall be a valid UUID(containing alphanumeric and '-' charactars only) in string format, or optionally HOSTNAME:UUID in string format
+
+### connected_workers (rename to workers?) shall be a dictionary (keyed by worker_name) with the following key/value pairs
 
 'available_slots' (int): # of slots the router reports a connected worker to have available
 
@@ -58,3 +60,8 @@
 'total_timeouts' (int64): # of REQUESTs that resulted in a TimeoutError
 
     
+'connected_queues' (rename to queues?) shall be a dictionary (keyed by queue_name) with the following key/value pairs
+
+'workers' (list): (priority, worker_name)
+'executed_functions' (list): executed_function_metric
+    'executed_function_metric' (dict): includes : 'path': (str), 'callable': (str), execution_count: (int64)
