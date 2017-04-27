@@ -24,7 +24,9 @@ STATUS:
  u'waiting_message_counts': [u'default: 6']}
 `
 
-ROUTER_SHOW_WORKERS
+ROUTER_SHOW_WORKERS:
+
+
 `{u'connected_queues': {u'default': [[10,
                                      u'c137973c-63f2-4826-8d5a-4b61704a5e04']]},
  u'connected_workers': {u'c137973c-63f2-4826-8d5a-4b61704a5e04': {u'available_slots': 4,
