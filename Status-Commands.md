@@ -64,6 +64,14 @@ worker_name shall be a valid UUID(containing alphanumeric and '-' charactars onl
 
 'workers' (list): (priority, worker_name)
 
-'executed_functions' (list): executed_function_metric
+'available_slots' (int): # of slots the router reports a connected queue to have available
 
-    'executed_function_metric' (dict): includes : 'path': (str), 'callable': (str), execution_count: (int64)
+'maximum_slots' (int): # of maximum slots the queue is configured with
+
+'total_requests_received' (int64): # of total REQUEST messages received on a queue since birth
+
+'total_readys_sent' (int64): # of total READY messages sent to broker queue since birth
+
+'bytes_received' (string): string representation of KiB/MiB etc. data received over socket per queue
+
+'total_timeouts' (int64): # of REQUESTs that resulted in a TimeoutError per queue
